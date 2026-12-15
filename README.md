@@ -1,7 +1,7 @@
 
 ## 📸 Скриншот работающего кластера
 
-![Kubernetes cluster](screenshots/k8s-cluster.png)
+![Kubernetes cluster](screenshots/1.png)
 
 На скриншоте — вывод `kubectl get nodes` с мастера: три ноды
 (`k8s-master`, `k8s-worker-1`, `k8s-worker-2`) в статусе `Ready`,

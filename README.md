@@ -1,3 +1,4 @@
+
 ## 📸 Скриншот работающего кластера
 
 ![Kubernetes cluster](screenshots/k8s-cluster.png)
